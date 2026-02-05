@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>إلى حبيبي</title>
+    <style>
+        body { background-color: #fff0f3; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; text-align: center; color: #d00000; }
+        .box { margin: 50px auto; padding: 20px; background: white; width: 80%; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        .hidden { display: none; }
+        img { max-width: 100%; border-radius: 15px; margin: 20px 0; }
+        input { padding: 10px; border: 2px solid #ffb3c1; border-radius: 10px; width: 200px; text-align: center; }
+        button { padding: 10px 20px; background: #ff4d6d; color: white; border: none; border-radius: 10px; cursor: pointer; margin-top: 10px; }
+        p { font-size: 1.2rem; line-height: 1.8; color: #590d22; }
+    </style>
+</head>
+<body>
+
+    <div id="login" class="box">
+        <h2>عشان تدخل محتاجة كلمة السر ❤️</h2>
+        <p>اكتب تاريخ أول يوم اتقابلنا فيه (مثلاً)</p>
+        <input type="password" id="pass" placeholder="اكتب هنا...">
+        <br>
+        <button onclick="check()">افتح القلب</button>
+    </div>
+
+    <div id="content" class="hidden box">
+        <h1>كل سنة وأنت حبيبي ❤️</h1>
+        <img src="رابط_صورتكم_هنا" alt="لحظة حلوة">
+        
+        <div style="padding: 20px;">
+            <p>اكتبي هنا جواب الحب بتاعك.. مثلاً:</p>
+            <p>"إلى أغلى إنسان في حياتي، حبيت أعملك حاجة مختلفة زيك.."</p>
+        </div>
+
+        <p>دي أغنيتنا:</p>
+        <iframe src="رابط_الأغنية_هنا" width="100%" height="80" frameborder="0"></iframe>
+    </div>
+
+    <script>
+        function check() {
+            var password = document.getElementById("pass").value;
+            // غيري 1234 للباسورد اللي تحبيه
+            if (password === "1234") {
+                document.getElementById("login").classList.add("hidden");
+                document.getElementById("content").classList.remove("hidden");
+            } else {
+                alert("كلمة السر غلط يا حبيبي.. حاول تاني!");
+            }
+        }
+    </script>
+</body>
+</html>
